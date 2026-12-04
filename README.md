@@ -1,51 +1,44 @@
+# THE WORLD TODAY — Friday 4 December 2026
+
 [![news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/queenxaz/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![reward](https://make.fun/badge/news-image-20261204/queenxaz/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-# THE WORLD TODAY — Friday 4 December 2026
+A one-image newspaper front page summing up the world's news of Friday
+4 December 2026 — 26 stories, all first reported that day (up to about
+08:30 UTC), across 5 regions and 8 fields.
 
-**26 stories · 5 regions · 8 fields · date-checked.**
+## What is on the page
 
-The whole world's news of Friday 4 December 2026, on one page. Abby
-Choi's killers are jailed for life, Edmundo Gonzalez comes home after
-27 months in exile, and Asian shares whipsaw as AI doubts return. Every
-story here happened — or was first reported — on 4 December 2026
-somewhere on Earth, up to ~08:30 UTC, the first hours of the day only.
-The DATE CHECK panel shows the work: the big 3 December stories are
-listed as left out on purpose, and the later-today ones as not yet.
+- Three lead stories with small drawn illustrations: the Abby Choi
+  murder verdicts and life sentences in Hong Kong; Edmundo Gonzalez
+  returning to Caracas after 27 months in exile; Asian shares whipsawing
+  while bitcoin falls to about $52,000, its lowest in two years.
+- Twelve more illustrated stories, numbered 4–15, from the Nikkei open
+  to the US jobs report due at 13:30 UTC.
+- An 11-item ALSO ON list of further stories from the day.
+- A UTC timeline strip with only verified times, a dotted world map
+  with 15 numbered pins, and a day-in-numbers strip.
+- A DATE CHECK box that says plainly what is in this edition, what was
+  left out because it was first reported on 3 December, and what had not
+  happened yet at the cutoff.
+- Region and field counts, a HOW SURE legend (CONFIRMED / REPORTED /
+  OFFICIAL / FORECAST), and a sources footer.
 
-## Inside the page
+The count is honest on purpose: only 26 stories could be verified as
+first reported on 4 December UTC by the ~08:30 UTC cutoff, so the paper
+says 26 instead of padding itself with older news.
 
-- **Three leads** — the Abby Choi guilty verdicts (life sentences;
-  the judge: "not just murder, it is slaughter"), Gonzalez landing in
-  Caracas to crowds chanting "elections now", and Asian shares
-  reversing gains with bitcoin at a two-year low.
-- **Twelve more illustrated stories**, each with a flat glyph, a region
-  tag, a confidence tag (CONFIRMED / REPORTED / OFFICIAL / FORECAST)
-  and its source.
-- **THE DAY IN UTC** — seven timed beats, from the 00:57 Nikkei open
-  to the 13:30 US jobs report.
-- **A dotted world map** with 15 numbered pins, one per illustrated
-  story.
-- **DATE CHECK** — TODAY (4 Dec, up to ~08:30 UTC) / LEFT OUT (3 Dec,
-  named) / NOT YET (later today and after, named).
-- **ALSO ON** — 11 further one-line stories, bringing the total to 26.
-- **BY REGION, BY FIELD, THE DAY IN NUMBERS** — the counts, the fields,
-  and the eight numbers that define the day.
-- **HOW SURE legend and sources** — nineteen outlets, plus original
-  drawings.
+## How to run it
 
-## Running it
-
-`main.py` draws the page with Pillow (`render.py`) and writes
-`/output/entry.png`. The drawing is fully deterministic — no network,
-no clock, no randomness — so two runs produce identical bytes. If the
-sandbox has no Pillow or fonts, `main.py` copies the shipped `entry.jpg`
-instead; it is a byte-identical render of the same page.
-
+```sh
+python3 main.py
 ```
-MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.png
-```
+
+This writes `entry.png` (1024×1024) into `$MAKEFUN_OUTPUT_DIR`, or into
+`./output` when that variable is not set. The drawing is fully
+deterministic — no network, no clock, no randomness — so running it twice
+produces identical bytes. It needs only Pillow and the DejaVu fonts.
 
 ## Licence
 
